@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Regions tied to a learned expanded state, never to a click target."""
 
 from __future__ import annotations

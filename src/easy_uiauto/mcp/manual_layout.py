@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Human-defined, window-relative regions shared by the GUI and scanner."""
 
 from __future__ import annotations

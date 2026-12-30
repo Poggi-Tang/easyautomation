@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Replay explicit knowledge navigation paths through the shared UIA controller."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Manage manual layouts in the existing Markdown UI knowledge vault."""
 
 from __future__ import annotations

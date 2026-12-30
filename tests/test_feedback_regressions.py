@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Regressions for the 2026-11-13 report, without desktop input or model calls."""
 
 from contextlib import nullcontext

@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Short native dialogs; persistent configuration stays in the shared service."""
 from __future__ import annotations
 

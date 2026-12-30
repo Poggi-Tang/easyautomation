@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Separate native captions, recorded UIA selectors and live observation handles."""
 
 from __future__ import annotations

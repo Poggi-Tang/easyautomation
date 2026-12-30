@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Exercise distribution and setup decisions without launching any user interface."""
 import importlib.util
 import json

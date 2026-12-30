@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Business goals derived at import, with coverage computed from the workflow catalog."""
 from pathlib import Path
 import re

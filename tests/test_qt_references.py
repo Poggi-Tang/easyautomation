@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 import pytest
 pytest.importorskip('PySide6')
 

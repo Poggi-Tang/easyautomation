@@ -328,3 +328,5 @@ Read these results without inferring unobserved provider capabilities:
 - Explicitly requested command effects have a before/after record and an evidence-based success condition.
 - Quarantined controls and their reasons are reported.
 - The vault path, source page screenshot, and numbered annotated page screenshot are returned.
+
+<!-- Maintainer: Poggi-Tang -->

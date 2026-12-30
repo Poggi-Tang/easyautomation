@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Isolated, cancellable jobs for the knowledge GUI; the UI never waits on UIA."""
 
 from __future__ import annotations

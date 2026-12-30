@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Large media documents use disk-backed sources without rejecting their images."""
 import hashlib
 import io

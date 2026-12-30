@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Scan a Windows application into an Obsidian-compatible UI knowledge vault."""
 
 from __future__ import annotations

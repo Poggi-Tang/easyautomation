@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Agent access to the GUI's existing vault, learning workers and workflow format."""
 from __future__ import annotations
 

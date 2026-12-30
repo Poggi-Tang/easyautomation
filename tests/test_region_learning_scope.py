@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Learning scope must be proved before any new region is archived."""
 from copy import deepcopy
 from types import SimpleNamespace

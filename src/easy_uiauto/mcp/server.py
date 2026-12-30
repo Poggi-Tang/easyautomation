@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """easy_uiauto MCP server for Windows desktop UI automation."""
 
 import argparse

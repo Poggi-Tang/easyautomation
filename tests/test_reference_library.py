@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 import io
 import json
 from email.message import Message

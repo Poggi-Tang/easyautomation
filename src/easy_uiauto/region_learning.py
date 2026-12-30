@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Native adapter for regional interaction exploration using the configured API."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Archive unused legacy labels only when a fresh scan proves their ownership."""
 from __future__ import annotations
 

@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Knowledge navigation and step tables keep stable record references."""
 from __future__ import annotations
 

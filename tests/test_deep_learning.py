@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Branch traversal tests use a deterministic app model, never desktop input."""
 from copy import deepcopy
 

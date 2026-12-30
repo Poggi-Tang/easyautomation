@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Top-level window inventory without querying the desktop UIA provider tree."""
 
 from __future__ import annotations

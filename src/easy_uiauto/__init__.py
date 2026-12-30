@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Maintainer: Poggi-Tang
 """easy-uiauto - UI automation toolkit based on pyautogui and uiautomation"""
 
 __version__ = "1.2.0"

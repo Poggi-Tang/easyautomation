@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Bind local annotations, or enumerate visible items inside a bound popup."""
 from __future__ import annotations
 

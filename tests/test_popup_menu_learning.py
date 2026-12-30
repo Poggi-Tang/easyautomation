@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Qt menu items must be current, scoped knowledge even without point hits."""
 from copy import deepcopy
 

@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Tests for application scanning and control-image verification."""
 
 from __future__ import annotations

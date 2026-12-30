@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Conservative identity checks for literal, named native UI actions.
 
 These aliases describe common UI actions, not application-specific selectors.

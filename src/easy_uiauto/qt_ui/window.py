@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Task-focused Qt knowledge manager over the existing vault and worker services."""
 from __future__ import annotations
 

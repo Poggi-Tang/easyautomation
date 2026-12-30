@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Region exploration with durable branches and shared, evidence-backed workflows.
 
 The controller has no desktop dependency. Native observation, planning and input

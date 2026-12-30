@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Source documents become editable, cited Markdown learning references."""
 from __future__ import annotations
 

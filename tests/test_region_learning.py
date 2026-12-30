@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Native adapter tests mock all desktop and API boundaries."""
 from copy import deepcopy
 from types import SimpleNamespace

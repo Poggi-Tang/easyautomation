@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Diff-driven learning of UI command effects and safe application exploration."""
 
 from __future__ import annotations

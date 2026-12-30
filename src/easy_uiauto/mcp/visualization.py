@@ -1,3 +1,4 @@
+# Maintainer: Poggi-Tang
 """Fast visual feedback for learned and executable UI controls."""
 
 from __future__ import annotations

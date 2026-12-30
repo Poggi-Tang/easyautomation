@@ -901,3 +901,5 @@ Release notes and upgrade instructions.
 - Utility functions for control caching and window management
 - Support for multiple UI frameworks (Win32, Qt)
 - CI, release, and PyPI publishing automation
+
+<!-- Maintainer: Poggi-Tang -->
